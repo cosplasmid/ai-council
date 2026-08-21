@@ -3,6 +3,14 @@
 
 A multi-agent debate system where several LLM agents with distinct personalities discuss a topic in rounds. Each agent can broadcast to a shared forum, whisper to another agent, search the web, and use conversation history. A summary agent wraps each round and the full debate. Useful for idea stress-testing, market-style feedback, and structured deliberation without a single model’s bias.
 
+## Demo
+
+A walkthrough of the council running a debate end to end:
+
+[![AI Council demo video](https://img.youtube.com/vi/J2IYhAond6g/hqdefault.jpg)](https://youtu.be/J2IYhAond6g)
+
+<https://youtu.be/J2IYhAond6g>
+
 ## What This Project Is
 
 - **Council**: A set of named agents that share a common **forum** (broadcast channel) and can send **whispers** (private messages) to each other.
